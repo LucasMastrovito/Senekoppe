@@ -6,7 +6,7 @@ export default function CardList({ type, entries }) {
     <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {entries.map((e) => (
         <Link key={e.slug} href={`/${type}/${e.slug}`}
-          className="overflow-hidden rounded-lg border border-neutral-200 hover:border-vert">
+          className="overflow-hidden rounded-lg border border-neutral-200 shadow-md transition duration-200 hover:scale-[1.03] hover:border-vert hover:shadow-lg">
           {e.image ? (
             <img src={e.image} alt="" className="aspect-[3/2] w-full object-cover" />
           ) : (

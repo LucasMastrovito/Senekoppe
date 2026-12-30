@@ -28,6 +28,12 @@ export default function RootLayout({ children }) {
           </div>
         </header>
         <main className="mx-auto w-full max-w-5xl flex-1 px-5 py-12">{children}</main>
+        <a
+          href="#top"
+          className="mx-auto mb-8 rounded-full border border-vert px-4 py-2 text-sm text-vert hover:bg-vert hover:text-white active:scale-95"
+        >
+          ↑ Retour en haut
+        </a>
         <footer className="border-t-4 border-rouge bg-vert-fonce text-white">
           <address className="mx-auto max-w-5xl px-5 py-8 not-italic leading-relaxed">
             <p className="font-bold">Association Sénékoppe</p>
