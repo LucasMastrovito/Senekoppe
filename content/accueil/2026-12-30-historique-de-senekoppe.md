@@ -1,8 +1,7 @@
 ---
 title: Historique de Sénékoppe
+image: /images/imga1190-jpg.jpg
 ---
-![](/images/imga1190-jpg.jpg)
-
 L’idée de réaliser une coopérative d’articles scolaires est née au cours d’un voyage au Sénégal, en discutant avec les villageois dont les familles souvent très nombreuses rencontrent des difficultés pour équiper correctement leurs enfants lors des rentrées scolaires.
 
 C’est ainsi qu’est née la première  «boutique pas comme les autres» dans laquelle les fournitures sont vendues sans bénéfice aux écoliers, favorisant ainsi l’accès à la scolarisation.
