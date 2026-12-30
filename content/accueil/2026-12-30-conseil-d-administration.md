@@ -2,7 +2,7 @@
 title: Conseil d'administration
 order: 4
 ---
-Le Bureau:
+## **Le Bureau:**
 
 GELAS ANNY, Co Présidente
 
@@ -12,7 +12,7 @@ VALERO Chantale, Trésorière
 
 ANDRE Pierre, Secrétaire et communication
 
-Les Membres:
+## **Les Membres:**
 
 BELLOT Anna
 
