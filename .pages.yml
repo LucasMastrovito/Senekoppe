@@ -11,3 +11,12 @@ content:
       - { name: title, label: Titre, type: string, required: true }
       - { name: date, label: Date, type: date, required: true }
       - { name: body, label: Contenu, type: rich-text }
+
+  - name: annonces
+    label: Annonces
+    type: collection
+    path: content/annonces
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: body, label: Contenu, type: rich-text }

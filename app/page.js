@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getArticles, formatDate } from "../lib/articles";
+import { getArticles, formatDate, getAnnonces } from "../lib/articles";
 
 export default function Home() {
   return (
@@ -10,6 +10,13 @@ export default function Home() {
           <h2><Link href={`/articles/${a.slug}`}>{a.title}</Link></h2>
           <p>{formatDate(a.date)}</p>
         </article>
+      ))}
+      <h1>Annonces</h1>
+      {getAnnonces().map((a) => (
+        <annonce key={a.slug}>
+          <h2><Link href={`/annonces/${a.slug}`}>{a.title}</Link></h2>
+          <p>{formatDate(a.date)}</p>
+        </annonce>
       ))}
     </main>
   );
