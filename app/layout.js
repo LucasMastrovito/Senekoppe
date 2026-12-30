@@ -1,20 +1,34 @@
-import "./globals.css";
 import Link from "next/link";
-import { getSections } from "../lib/sections";
+import { Figtree } from "next/font/google";
+import "./globals.css";
+import { SITE_NAME } from "../lib/config";
+import { getSections } from "../lib/content";
 
-export const metadata = { title: "Site de l’asso (test)" };
+const font = Figtree({ subsets: ["latin"] });
+
+export const metadata = { title: SITE_NAME };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="fr">
-      <body>
-        <nav style={{ display: "flex", gap: "1rem" }}>
-          <Link href="/">Accueil</Link>
-          {getSections().map((s) => (
-            <Link key={s.name} href={`/${s.name}`}>{s.label}</Link>
-          ))}
-        </nav>
-        {children}
+      <body className={`${font.className} flex min-h-screen flex-col bg-white text-neutral-800`}>
+        <header className="border-b-4 border-rouge bg-vert-fonce text-white">
+          <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-5 py-4">
+            <Link href="/" className="flex items-center gap-3 text-xl font-bold">
+              <img src="/images/logo.jpg" alt="" className="h-12 w-auto" />
+              {SITE_NAME}
+            </Link>
+            <nav className="flex flex-wrap gap-x-6 gap-y-2">
+              {getSections().map((s) => (
+                <Link key={s.name} href={`/${s.name}`} className="hover:underline underline-offset-4">
+                  {s.label}
+                </Link>
+              ))}
+            </nav>
+          </div>
+        </header>
+        <main className="mx-auto w-full max-w-5xl flex-1 px-5 py-12">{children}</main>
+        <footer className="bg-vert-pale py-6 text-center text-sm">{SITE_NAME}</footer>
       </body>
     </html>
   );

@@ -3,28 +3,35 @@ media:
   output: /images
 
 content:
-  - name: articles
-    label: Articles
+  - name: accueil
+    label: Accueil
     type: collection
-    path: content/articles
+    path: content/accueil
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: body, label: Contenu, type: rich-text }
+
+  - name: fonctionnement
+    label: Fonctionnement de Sénékoppe
+    type: collection
+    path: content/fonctionnement
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: body, label: Contenu, type: rich-text }
+
+  - name: missions
+    label: Retour de missions
+    type: collection
+    path: content/missions
     fields:
       - { name: title, label: Titre, type: string, required: true }
       - { name: date, label: Date, type: date, required: true }
       - { name: body, label: Contenu, type: rich-text }
 
-  - name: annonces
-    label: Annonces
+  - name: cooperatives
+    label: Coopératives
     type: collection
-    path: content/annonces
-    fields:
-      - { name: title, label: Titre, type: string, required: true }
-      - { name: date, label: Date, type: date, required: true }
-      - { name: body, label: Contenu, type: rich-text }
-
-  - name: events
-    label: Evénements
-    type: collection
-    path: content/events
+    path: content/cooperatives
     fields:
       - { name: title, label: Titre, type: string, required: true }
       - { name: body, label: Contenu, type: rich-text }
