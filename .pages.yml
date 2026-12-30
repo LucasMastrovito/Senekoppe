@@ -19,3 +19,11 @@ content:
     fields:
       - { name: title, label: Titre, type: string, required: true }
       - { name: body, label: Contenu, type: rich-text }
+
+  - name: events
+    label: Evénements
+    type: collection
+    path: content/events
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: body, label: Contenu, type: rich-text }
