@@ -1,6 +1,6 @@
 ---
 title: Nos ressources
-order: 3
+order: 4
 ---
 Les ressources de SENEKOPPE sont essentiellement des adhésions et dons de personnes intéressées par cette action.
 
