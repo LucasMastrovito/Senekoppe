@@ -1,5 +1,6 @@
 ---
 title: Présentation de Sénékoppe
+order: 1
 image: /images/imgp0339-jpg.jpg
 ---
 Pour les familles sénégalaises, et notamment celles qui habitent dans des villages accessibles seulement par la piste ou la pirogue, équiper les enfants pour l’école est un réel défi.  
