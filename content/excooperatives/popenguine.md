@@ -1,8 +1,8 @@
 ---
-title: "Popenguine"
-order: 5
-image: /images/les-ex-cooperatives-5-1.jpg
+title: Popenguine
+order: 6
 visible: true
+image: /images/les-ex-cooperatives-5-1.jpg
 ---
 En octobre 2004, c’est ici que tout a commencé …. et plein de choses se sont passées là-bas, depuis la naissance de cette coopérative !!
 
