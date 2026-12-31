@@ -4,6 +4,7 @@ import "./globals.css";
 import { SITE_NAME } from "../lib/config";
 import { getSections } from "../lib/content";
 import Nav from "./Nav";
+import ScrollTop from "./Scrolltop";
 
 const font = Figtree({ subsets: ["latin"] });
 
@@ -52,6 +53,7 @@ export default function RootLayout({ children }) {
             </div>
           </div>
         </footer>
+        <ScrollTop />
       </body>
     </html>
   );
