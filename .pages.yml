@@ -15,7 +15,7 @@ content:
       - { name: body, label: Contenu, type: rich-text }
 
   - name: fonctionnement
-    label: Fonctionnement de Sénékoppe
+    label: Fonctionnement
     type: collection
     path: content/fonctionnement
     fields:
@@ -31,8 +31,9 @@ content:
     path: content/missions
     fields:
       - { name: title, label: Titre, type: string, required: true }
-      - { name: date, label: Date, type: date, required: true }
+      - { name: order, label: Ordre, type: number }
       - { name: visible, label: Visible sur le site, type: boolean, default: true }
+      - { name: image, label: Image, type: image }
       - { name: body, label: Contenu, type: rich-text }
 
   - name: cooperatives
@@ -47,9 +48,42 @@ content:
       - { name: body, label: Contenu, type: rich-text }
 
   - name: aide
-    label: Aide supplémentaire à la scolarité
+    label: Aide à la scolarité
     type: collection
     path: content/aide
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: order, label: Ordre, type: number }
+      - { name: visible, label: Visible sur le site, type: boolean, default: true }
+      - { name: image, label: Image, type: image }
+      - { name: body, label: Contenu, type: rich-text }
+
+  - name: realisations
+    label: Réalisations annexes
+    type: collection
+    path: content/realisations
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: order, label: Ordre, type: number }
+      - { name: visible, label: Visible sur le site, type: boolean, default: true }
+      - { name: image, label: Image, type: image }
+      - { name: body, label: Contenu, type: rich-text }
+
+  - name: excooperatives
+    label: Ex-Coopératives
+    type: collection
+    path: content/excooperatives
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: order, label: Ordre, type: number }
+      - { name: visible, label: Visible sur le site, type: boolean, default: true }
+      - { name: image, label: Image, type: image }
+      - { name: body, label: Contenu, type: rich-text }
+
+  - name: france
+    label: Manifestations en France
+    type: collection
+    path: content/france
     fields:
       - { name: title, label: Titre, type: string, required: true }
       - { name: order, label: Ordre, type: number }

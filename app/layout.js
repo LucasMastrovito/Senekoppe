@@ -3,6 +3,7 @@ import { Figtree } from "next/font/google";
 import "./globals.css";
 import { SITE_NAME } from "../lib/config";
 import { getSections } from "../lib/content";
+import Nav from "./Nav";
 
 const font = Figtree({ subsets: ["latin"] });
 
@@ -18,13 +19,12 @@ export default function RootLayout({ children }) {
               <img src="/images/logo.jpg" alt="" className="h-12 w-auto" />
               {SITE_NAME}
             </Link>
-            <nav className="flex flex-wrap gap-x-6 gap-y-2">
-              {getSections().map((s) => (
-                <Link key={s.name} href={`/${s.name}`} className="hover:underline underline-offset-4">
-                  {s.label}
-                </Link>
-              ))}
-            </nav>
+            <Nav
+              links={[
+                ...getSections().map((s) => ({ href: `/${s.name}`, label: s.label })),
+                { href: "/adhesion", label: "Adhésion" },
+              ]}
+            />
           </div>
         </header>
         <main className="mx-auto w-full max-w-5xl flex-1 px-5 py-12">{children}</main>
@@ -37,14 +37,18 @@ export default function RootLayout({ children }) {
         <footer className="border-t-4 border-rouge bg-vert-fonce text-white">
           <div className="mx-auto flex max-w-5xl flex-col items-start gap-6 px-5 py-8 text-left leading-relaxed sm:flex-row sm:justify-center sm:gap-16">
             <address className="not-italic">
-              <p className="font-bold">Association Sénékoppe</p>
+              <p className="font-bold">Association Sénékoppe:</p>
               <p>520 chemin de Germany 69440 Mornant</p>
             </address>
             <div>
-              <p className="font-bold">Email</p>
+              <p className="font-bold">Email:</p>
               <a href="mailto:senekoppe@gmail.com" className="underline underline-offset-4">
                 senekoppe@gmail.com
               </a>
+            </div>
+            <div>
+              <p className="font-bold">Participer:</p>
+              <Link href="/adhesion" className="hover:underline underline-offset-4">Adhésion</Link>
             </div>
           </div>
         </footer>

@@ -1,6 +1,7 @@
 ---
 title: Conseil d'administration
 order: 6
+visible: true
 ---
 ### **Le Bureau:**
 
