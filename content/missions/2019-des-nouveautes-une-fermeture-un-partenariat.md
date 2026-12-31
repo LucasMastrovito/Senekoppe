@@ -3,7 +3,7 @@ title: "2019 Des nouveautés, une fermeture un partenariat"
 order: 5
 visible: true
 ---
-- [**des tables-bancs**](https://senekoppe.asso-web.com/118+2019-des-tables-bancs-pour-le-college-de-diamniadio.html) pour le collège de DIAMNIADIO
+- [**des tables-bancs**](https://senekoppe.vercel.app/aide/2019-des-tables-bancs-pour-le-college-de-diamniadio) pour le collège de DIAMNIADIO
 
 - [**des grandes tables basses**](https://senekoppe.asso-web.com/117+2019-des-tables-basses-pour-la-garderie-de-diamniadio.html) pour la garderie de DIAMNIADIO
 
