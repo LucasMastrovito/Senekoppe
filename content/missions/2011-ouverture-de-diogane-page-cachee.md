@@ -1,7 +1,7 @@
 ---
-title: "2011 ouverture de Diogane (Page cachée)"
+title: 2011 ouverture de Diogane
 order: 14
-visible: true
+visible: false
 ---
 En novembre 2011, la délégation Sénékoppe a eu le plaisir de mettre en place la cinquième coopérative à DIOGANE, petite île du Siné- Saloum, sur laquelle nous travaillons en collaboration avec l’association VSF.
 

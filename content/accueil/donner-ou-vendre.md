@@ -1,8 +1,8 @@
 ---
-title: "Donner ou vendre"
-order: 2
-image: /images/objectifs-de-senekoppe-2-1.jpg
+title: Donner ou vendre
+order: 5
 visible: true
+image: /images/objectifs-de-senekoppe-2-1.jpg
 ---
 Dans ces « boutiques pas comme les autres », les fournitures sont vendues sans bénéfice aux écoliers africains.
 

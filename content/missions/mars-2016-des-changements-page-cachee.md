@@ -1,8 +1,8 @@
 ---
-title: "Mars 2016 des changements (page cachée)"
+title: Mars 2016 des changements
 order: 10
+visible: false
 image: /images/retour-de-mission-10-1.jpg
-visible: true
 ---
 LANGOMACK
 

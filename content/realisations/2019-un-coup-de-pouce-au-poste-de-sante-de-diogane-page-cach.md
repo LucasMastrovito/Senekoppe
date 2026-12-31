@@ -1,8 +1,8 @@
 ---
-title: "2019 un coup de pouce au poste de santé de diogane (page cachee)"
+title: 2019 un coup de pouce au poste de santé de diogane
 order: 7
+visible: false
 image: /images/realisations-annexes-7-1.jpg
-visible: true
 ---
 Est-ce que ça peut vous intéresser??
 

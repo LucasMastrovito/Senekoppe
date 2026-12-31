@@ -1,8 +1,8 @@
 ---
 title: "2011: Ouverture de Ndiarogne"
 order: 4
+visible: false
 image: /images/les-ex-cooperatives-4-2.jpg
-visible: true
 ---
 Pour mettre en place la sixième coopérative, nous avons utilisé les compétences de Cheikh Camara, coordinateur des écoles de la communauté rurale de Nguégniène. Nous le remercions vivement pour s’être mis à la disposition de Sénékoppe.
 

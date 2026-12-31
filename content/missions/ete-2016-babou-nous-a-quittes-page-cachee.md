@@ -1,8 +1,8 @@
 ---
-title: "Eté 2016 Babou nous a quittés (page cachee)"
+title: Eté 2016 Babou nous a quittés
 order: 9
+visible: false
 image: /images/retour-de-mission-9-1.jpg
-visible: true
 ---
 Bassoul a vécu des moments difficiles, cet été 2016:
 

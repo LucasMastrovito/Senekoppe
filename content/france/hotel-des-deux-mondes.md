@@ -1,7 +1,7 @@
 ---
-title: "Hôtel des deux mondes"
+title: Hôtel des deux mondes
 order: 2
-visible: true
+visible: false
 ---
 La soirée théâtre du 29 mai 2015 a été une réussite!
 

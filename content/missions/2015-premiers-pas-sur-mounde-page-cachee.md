@@ -1,8 +1,8 @@
 ---
-title: "2015 premiers pas sur Mounde (page cachée)"
+title: 2015 premiers pas sur Mounde
 order: 12
+visible: false
 image: /images/retour-de-mission-12-1.jpg
-visible: true
 ---
 La mission 2014 avait été annulée à cause du virus EBOLA, elle a eu lieu en mars 2015.
 

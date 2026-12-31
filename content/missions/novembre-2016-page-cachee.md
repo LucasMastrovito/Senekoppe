@@ -1,7 +1,7 @@
 ---
-title: "Novembre 2016 (page cachée)"
+title: Novembre 2016
 order: 8
-visible: true
+visible: false
 ---
 Bassoul: une ré-organisation de l'équipe de gestion cliquez sur le lien suivant Bassoul
 
