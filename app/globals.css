@@ -14,3 +14,12 @@ main img {
   border: 1px solid rgb(0 0 0 / 0.16);
   box-shadow: 0 4px 14px rgb(0 0 0 / 0.18);
 }
+
+/* @media (min-width: 640px) {
+  .prose img {
+    float: right;
+    width: 40%;
+    margin: 0.25rem 0 1rem 1.5rem;
+  }
+  .prose { display: flow-root; }
+} */

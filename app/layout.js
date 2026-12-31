@@ -35,16 +35,18 @@ export default function RootLayout({ children }) {
           ↑ Retour en haut
         </a>
         <footer className="border-t-4 border-rouge bg-vert-fonce text-white">
-          <address className="mx-auto max-w-5xl px-5 py-8 not-italic leading-relaxed">
-            <p className="font-bold">Association Sénékoppe</p>
-            <p>520 chemin de Germany</p>
-            <p>69440 Mornant</p>
-            <p className="mt-3">
+          <div className="mx-auto flex max-w-5xl flex-col items-start gap-6 px-5 py-8 text-left leading-relaxed sm:flex-row sm:justify-center sm:gap-16">
+            <address className="not-italic">
+              <p className="font-bold">Association Sénékoppe</p>
+              <p>520 chemin de Germany 69440 Mornant</p>
+            </address>
+            <div>
+              <p className="font-bold">Email</p>
               <a href="mailto:senekoppe@gmail.com" className="underline underline-offset-4">
                 senekoppe@gmail.com
               </a>
-            </p>
-          </address>
+            </div>
+          </div>
         </footer>
       </body>
     </html>
