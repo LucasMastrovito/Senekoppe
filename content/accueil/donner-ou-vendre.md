@@ -1,6 +1,6 @@
 ---
 title: Donner ou vendre
-order: 4
+order: 5
 visible: true
 image: /images/objectifs-de-senekoppe-2-1.jpg
 ---
