@@ -10,6 +10,7 @@ content:
     fields:
       - { name: title, label: Titre, type: string, required: true }
       - { name: order, label: Ordre, type: number }
+      - { name: visible, label: Visible sur le site, type: boolean, default: true }
       - { name: image, label: Image, type: image }
       - { name: body, label: Contenu, type: rich-text }
 
@@ -20,6 +21,7 @@ content:
     fields:
       - { name: title, label: Titre, type: string, required: true }
       - { name: order, label: Ordre, type: number }
+      - { name: visible, label: Visible sur le site, type: boolean, default: true }
       - { name: image, label: Image, type: image }
       - { name: body, label: Contenu, type: rich-text }
 
@@ -30,6 +32,7 @@ content:
     fields:
       - { name: title, label: Titre, type: string, required: true }
       - { name: date, label: Date, type: date, required: true }
+      - { name: visible, label: Visible sur le site, type: boolean, default: true }
       - { name: body, label: Contenu, type: rich-text }
 
   - name: cooperatives
@@ -39,6 +42,7 @@ content:
     fields:
       - { name: title, label: Titre, type: string, required: true }
       - { name: order, label: Ordre, type: number }
+      - { name: visible, label: Visible sur le site, type: boolean, default: true }
       - { name: image, label: Image, type: image }
       - { name: body, label: Contenu, type: rich-text }
 
@@ -49,5 +53,6 @@ content:
     fields:
       - { name: title, label: Titre, type: string, required: true }
       - { name: order, label: Ordre, type: number }
+      - { name: visible, label: Visible sur le site, type: boolean, default: true }
       - { name: image, label: Image, type: image }
       - { name: body, label: Contenu, type: rich-text }
