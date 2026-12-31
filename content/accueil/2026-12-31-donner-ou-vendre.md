@@ -1,6 +1,6 @@
 ---
 title: Donner ou vendre ??
-order: 4
+order: 5
 image: /images/img-0050-2004.jpg
 ---
 Dans ces « boutiques pas comme les autres », les fournitures sont vendues sans bénéfice aux écoliers africains.
