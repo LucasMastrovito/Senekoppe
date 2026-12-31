@@ -1,6 +1,7 @@
 ---
 title: Naissance de Sénékoppe
 order: 3
+visible: false
 ---
 ##### **Sénékoppe?**
 
