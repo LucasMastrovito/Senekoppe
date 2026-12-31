@@ -1,6 +1,6 @@
 ---
 title: Conseil d'administration
-order: 4
+order: 6
 ---
 ### **Le Bureau:**
 
