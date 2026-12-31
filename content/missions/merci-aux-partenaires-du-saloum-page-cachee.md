@@ -1,8 +1,8 @@
 ---
-title: "Merci aux partenaires du saloum (page cachée)"
+title: Merci aux partenaires du saloum
 order: 6
+visible: false
 image: /images/retour-de-mission-6-1.jpg
-visible: true
 ---
 Pour cette rentrée 2018, Oussénou de Diamniadio a obtenu une aide conséquente de la part de Badara DIOME, maire de la communauté rurale de Djirnda, qui a mis sa voiture à disposition, et payé le carburant pour aller acheter les fournitures scolaires à Kaolack.
 
