@@ -1,6 +1,6 @@
 ---
 title: "2011: Ouverture de Ndiarogne"
-order: 4
+order: 5
 visible: false
 image: /images/les-ex-cooperatives-4-2.jpg
 ---
