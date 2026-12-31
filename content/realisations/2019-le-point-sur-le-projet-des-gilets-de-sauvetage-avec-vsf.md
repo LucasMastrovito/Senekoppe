@@ -1,8 +1,8 @@
 ---
-title: "2019 le point sur le projet des gilets de sauvetage avec VSF (page cachée)"
+title: 2019 le point sur le projet des gilets de sauvetage avec VSF
 order: 9
+visible: false
 image: /images/realisations-annexes-9-1.jpg
-visible: true
 ---
 En juin 2017, nous avions été informés par VSF, qu'une vingtaine de femmes s'étaient noyées lors du naufrage de leur pirogue, alors qu'elles rejoignaient le village après leur journée de pêche aux coquillages. Aucune d'entre elles ne portait de gilet de sauvetage.
 
