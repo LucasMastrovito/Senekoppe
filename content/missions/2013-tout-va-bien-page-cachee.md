@@ -1,8 +1,8 @@
 ---
-title: "2013 tout va bien (page cachée)"
+title: 2013 tout va bien
 order: 13
+visible: false
 image: /images/retour-de-mission-13-1.jpg
-visible: true
 ---
 Tout le programme de la mission fixé par le CA a été réalisé. Nous avons visité les coopératives et mis en place celle de NGadior.
 
