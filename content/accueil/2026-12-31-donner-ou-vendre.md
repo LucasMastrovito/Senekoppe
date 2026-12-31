@@ -7,7 +7,7 @@ Dans ces « boutiques pas comme les autres », les fournitures sont vendues sa
 
 *Notre objectif aurait pu être de ++donner++ les fournitures scolaires.* 
 
-***Notre choix a été différent, pourquoi ??***
+> ***Notre choix a été différent, pourquoi ??***
 
 L’objet donné est souvent dévalorisé et très vite considéré comme un dû.
 
