@@ -1,7 +1,7 @@
 ---
-title: "2016 Des livres pour les iles du saloum (page cachée)"
+title: 2016 Des livres pour les iles du saloum
 order: 11
-visible: true
+visible: false
 ---
 Rencontré lors de notre mission 2015, le professeur de français de DIOGANE nous avait informés du manque de livres pour les collégiens. De retour en France, suite à un appel lancé aux adhérents, nous avons pu trouver de nombreux manuels qui ont été acheminés jusque dans les îles du Saloum.
 
